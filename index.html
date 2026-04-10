@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Actualizar ESP32</title>
+  <script type="module" src="https://unpkg.com/esp-web-tools@9/dist/web/install-button.js?module"></script>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #111;
+      color: white;
+      padding-top: 50px;
+    }
+
+    h1 {
+      color: #00ffcc;
+    }
+
+    .box {
+      background: #1e1e1e;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Actualización de Sistema ESP32</h1>
+
+  <div class="box">
+    <p>Conecta tu dispositivo por USB</p>
+    <p>Haz clic en el botón para instalar la última versión</p>
+
+    <esp-web-install-button manifest="manifest.json">
+      <button>🔌 Conectar y Actualizar</button>
+    </esp-web-install-button>
+
+  </div>
+
+</body>
+</html>
